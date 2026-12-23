@@ -15,7 +15,7 @@
         "next": "16.4.5",
         "react": "19.1.0",
         "react-dom": "19.1.0",
-        "react-pdf-charts": "0.4.2",
+        "react-pdf-charts": "1.0.2",
         "recharts": "2.15.3",
         "typescript": "5.8.3"
     }
